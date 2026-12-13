@@ -37,6 +37,13 @@ ninja.data = [{
           handler: () => {
             window.location.href = "/cv/";
           },
+        },{id: "nav-tablas-con-gráficos",
+          title: "Tablas con gráficos",
+          description: "Convertidor de tablas de Word a gráficos con revisión visual",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/tablas-con-graficos/";
+          },
         },{id: "post-a-post-with-plotly-js",
         
           title: "a post with plotly.js",
